@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/ferrari-header.png" width="100%" alt="GLM-5.2 EXL3 and NF3-Hybrid Blackwell Inference Study"></p>
+
 # GLM-5.2 Blackwell Inference Study: EXL3 and NF3 Hybrid
 
 A reproducible record of GLM-5.2 inference measurements collected on 23–27 July 2026 with four NVIDIA RTX PRO 6000 Blackwell Workstation Edition GPUs. The study covers a rank-sliced 3.0 bpw EXL3/Trellis checkpoint from the original Gilded Gnosis v20 evaluation through an issue #34 RC2 rebase, experimental EXL3-quantized MTP layer 78, a topology-aware v26 Pareto study, matched GLM-5.2-Vision canaries, a bounded MXFP8/NVFP4/NF3 hybrid study, and the final issue #33-era EXL3 runtime and flag audit.
